@@ -12,11 +12,5 @@ Hi ☺️, I'm ABOLHOUL, A Junior Front-End developer from Iran<br>I'm currently
 ![](https://streak-stats.demolab.com/?user=AbolHoul01&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=AbolHoul01&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AbolHoul01&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4)
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AbolHoul01&limit=5&theme=dark&combine_all_yearly_contributions=true)

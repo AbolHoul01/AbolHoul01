@@ -20,8 +20,3 @@ Hi ☺️, I'm ABOLHOUL, A Junior Front-End developer from Iran<br>I'm currently
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=AbolHoul01&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://komarev.com/ghpvc/?username=AbolHoul01&icon=2&color=2)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
